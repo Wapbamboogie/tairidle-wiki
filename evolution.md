@@ -197,5 +197,5 @@ This page lists all the special evolution methods that some pokemon requires suc
 | Pokémon | Method | Evolves To |
 |---------|--------|-----------|
 | Inkay | Shake the pokemon while in your party | Malamar |
-| Milcery | Skake the pokemon while in your party | Alcremie (Random Form) |
+| Milcery | Shake the pokemon while in your party | Alcremie (Random Form) |
 | Yamask Galar | Have the pokemon under 50% HP | Cofagrigus |
