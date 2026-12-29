@@ -1,24 +1,40 @@
-import { defineConfig } from 'vitepress'
+﻿import { defineConfig } from 'vitepress'
+
+const DISCORD = 'https://discord.gg/qxJKQEx7hN'
 
 export default defineConfig({
   title: 'Tairidle Wiki',
-  description: 'Community wiki for Tairidle — the Pokémon idle game',
+  description: 'Community wiki for Tairidle, the Pokémon idle game',
   lang: 'en-US',
+  lastUpdated: true,
 
   themeConfig: {
-    logo: '/favicon.ico',
+    logo: '/favicon.svg',
     siteTitle: 'Tairidle Wiki',
 
     nav: [
       { text: 'Play', link: 'https://tairidle.com' },
-      { text: 'Discord', link: 'https://discord.gg/tairidle' },
+      { text: 'Discord', link: DISCORD },
     ],
 
     sidebar: [
       {
-        text: 'Game Mechanics',
+        text: 'Start Here',
         items: [
           { text: 'Home', link: '/' },
+          { text: 'Getting Started', link: '/getting-started' },
+          { text: 'Offline Progress', link: '/offline' },
+        ],
+      },
+      {
+        text: 'Pokémon',
+        items: [
+          { text: 'Encounters and Locations', link: '/encounters' },
+          { text: 'Special Evolution Methods', link: '/evolution' },
+          { text: 'Ability Field Effects', link: '/ability_field_effects' },
+          { text: 'Shinies and Variants', link: '/shinies' },
+          { text: 'Chromas', link: '/chroma' },
+          { text: 'Breeding (Day Care)', link: '/breeding' },
         ],
       },
       {
@@ -26,19 +42,18 @@ export default defineConfig({
         items: [
           { text: 'TM Locations', link: '/tms' },
           { text: 'Shop Items Locations', link: '/shop' },
+          { text: 'Held Items and Mega Evolution', link: '/held-items' },
+          { text: 'Incense (Apothecary)', link: '/incense' },
         ],
       },
       {
-        text: 'Guides',
+        text: 'Places and Activities',
         items: [
-          { text: 'Pokémon Special Evolution Methods', link: '/evolution' },
+          { text: 'Bikes and Mission Stamps', link: '/bikes' },
+          { text: 'Game Corner', link: '/game-corner' },
+          { text: 'Battle Tower', link: '/battle-tower' },
+          { text: 'Trading', link: '/trading' },
           { text: 'Ruins Riddles', link: '/riddles' },
-        ],
-      },
-      {
-        text: 'Encounters',
-        items: [
-          { text: 'Encounters List and Locations', link: '/encounters' },
         ],
       },
       {
@@ -47,13 +62,12 @@ export default defineConfig({
           { text: 'Contributing', link: '/contributing' },
         ],
       },
-      
     ],
 
     search: { provider: 'local' },
 
     socialLinks: [
-      { icon: 'discord', link: 'https://discord.gg/tairidle' },
+      { icon: 'discord', link: DISCORD },
     ],
 
     footer: {
@@ -67,6 +81,6 @@ export default defineConfig({
   },
 
   head: [
-    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['link', { rel: 'icon', href: '/favicon.svg' }],
   ],
 })

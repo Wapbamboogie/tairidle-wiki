@@ -10,35 +10,50 @@ hero:
       text: Play Tairidle
       link: https://tairidle.com
     - theme: alt
-      text: TM Locations
-      link: /tms
+      text: Getting Started
+      link: /getting-started
     - theme: alt
-      text: Items locations in shops
-      link: /shop
+      text: Encounters
+      link: /encounters
     - theme: alt
-      text: Special Evolutions Methods
-      link: /evolution
-    - theme: alt
-      text: Encounters and Locations
-      link: /encounters 
-    - theme: alt
-      text: Guide Ruins Riddles
-      link: /riddles  
+      text: Chromas
+      link: /chroma
 
 features:
-  - title: TM Locations
-    details: A complete list of all 171 TMs and where to find them — shops, gyms, area rewards, and wild drops.
-    link: /tms
-  - title: Shops
-    details: A complete list of all the items that can be bought in the shops and where to find them.
-    link: /shop
-  - title: Evolution Methods
-    details: A complete list of all the special evolutions methods for pokemon that doesn't evolve by leveling up.
-    link: /evolution
+  - title: Getting Started
+    details: New to Tairidle? How battling, catching, badges and facilities work, in the order you'll meet them.
+    link: /getting-started
   - title: Encounters and Locations
-    details: A complete list of all the pokemon encounters per routes as well as their level range and their enounter rate
+    details: Every route's Pokémon with level ranges and encounter rates, plus the shiny unlock phases.
     link: /encounters
-  - title: Guide Ruins Riddles
-    details: A guide for the ruins riddles as well as hints for those who just wants a bit of help
+  - title: Shinies and Variants
+    details: Shiny odds and everything that changes them, and the Shiny, Chroma and Prismatic tiers.
+    link: /shinies
+  - title: Chromas
+    details: Player-designed shinies. How design slots, claims, Chroma lines and breeding work.
+    link: /chroma
+  - title: Breeding (Day Care)
+    details: Egg laying, hatch times, Day Care weight and egg shiny odds, with worked examples.
+    link: /breeding
+  - title: Incense (Apothecary)
+    details: Every incense, what it does, how long it lasts and how to blend it.
+    link: /incense
+  - title: Evolution Methods
+    details: Stones, held items, locations, moves and every special evolution method.
+    link: /evolution
+  - title: Ability Field Effects
+    details: Abilities that help outside battle, from item drops to breeding speed.
+    link: /ability_field_effects
+  - title: TMs, Shops and Held Items
+    details: Where to find every TM and shop item, plus held items and Mega Evolution.
+    link: /tms
+  - title: Bikes and Mission Stamps
+    details: The Bike Shop, daily jobs and what Mission Stamps buy.
+    link: /bikes
+  - title: Game Corner, Battle Tower and Trading
+    details: Coins and prizes, Tower rewards, and how trades work.
+    link: /game-corner
+  - title: Ruins Riddles
+    details: A guide to the ruins riddles, with hints for those who just want a nudge.
     link: /riddles
 ---
