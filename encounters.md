@@ -1897,6 +1897,38 @@ Unlocks once you have caught a shiny of: Slugma, Numel, Torkoal, Heatmor, Larves
 
 ---
 
+## Roamers
+
+Once you claim Professor Oak's **151 Pokédex** reward, roaming legendaries can appear on **any route**, in place of the normal encounter.
+
+| Condition | Roamer chance per wild encounter |
+|---|---|
+| Normal | **1 in 2,000** (any roamer) |
+| Honey targeting at least one roamer | **1 in 1,000**, and only your targeted roamers appear |
+| Summit Incense lit | the chance goes up further with the incense's strength, down to **1 in 500** when combined with Honey (see [Incense](./incense)) |
+
+| Pokémon | Level |
+|---|---|
+| Raikou | 60 |
+| Entei | 60 |
+| Suicune | 60 |
+| Latias | 60 |
+| Latios | 60 |
+| Uxie | 60 |
+| Mesprit | 60 |
+| Azelf | 60 |
+| Cresselia | 60 |
+| Tornadus | 65 |
+| Thundurus | 65 |
+| Landorus | 65 |
+| Galarian Articuno | 70 |
+| Galarian Zapdos | 70 |
+| Galarian Moltres | 70 |
+
+The **Roamers** view in Catch Settings lists them all, so you can set how each one is caught.
+
+---
+
 ## Notes
 
 - **Wild forms**: some species spawn in a random form. Pikachu at Viridian Forest can rarely (1 in 50) be a Cosplay Pikachu, and Pikachu at the Power Plant can rarely (1 in 50) wear a cap. Rotom can appear in any of its appliance forms, Unown in any letter, and Flabébé in any of its five flower colours. Furfrou, Oricorio, Minior, Basculin, Pumpkaboo, Deerling, Sinistea and Tatsugiri also spawn in random forms, and female Indeedee use their own look.
