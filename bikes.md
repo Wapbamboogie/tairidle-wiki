@@ -1,6 +1,6 @@
 # Bikes and Mission Stamps
 
-The **Bike Shop** in Cerulean City arrived in version 0.10. Every day it hands you one job (the **daily mission**). Finish it and you get **Mission Stamps**, which buy **bikes** and permanent **charms**. A bike moves you to a new route every 2 hours, even while you are away, and gives you better shiny odds there. Charms are one-time buys that improve offline progress, eggs, item drops, Game Coins and incense.
+The **Bike Shop** in Cerulean City arrived in version 0.10. Every day it hands you one job (the **daily mission**). Finish it and you get **Mission Stamps**, which buy **bikes** and permanent **charms**. A bike moves you to a new route every 2 hours, even while you are away, and gives you better Shiny, Chroma and Prismatic odds there. Charms are one-time buys that improve offline progress, eggs, item drops, Game Coins and incense.
 
 ---
 
@@ -67,8 +67,8 @@ Each bike costs **50 Mission Stamps** and is yours for good. You can own both, b
 
 | Bike | Price | Where it takes you | Shiny bonus | Stamp cost |
 |---|---|---|---|---|
-| **Mach Bike** | **50** | Follows the **Shiny Surge** route | **+15%** shiny odds on the Surge route | **1 stamp** per 2-hour route |
-| **Acro Bike** | **50** | Hops between **6 to 12 places** you pick | **+5%** shiny odds at its current place | **1 stamp every second hop** |
+| **Mach Bike** | **50** | Follows the **Shiny Surge** route | **+15%** Shiny, Chroma and Prismatic odds on the Surge route | **1 stamp** per 2-hour route |
+| **Acro Bike** | **50** | Hops between **6 to 12 places** you pick | **+5%** Shiny, Chroma and Prismatic odds at its current place | **1 stamp every second hop** |
 
 ### How riding works
 
